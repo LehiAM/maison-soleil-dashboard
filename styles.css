@@ -54,7 +54,7 @@ h1{
 
 .dashboard{
     display: grid;
-    grid-template-columns: 250px 1fr;
+    grid-template-columns: 260px 1fr;
     min-height: 100vh;
 }
 
@@ -99,14 +99,27 @@ h1{
     flex-direction: column;
     gap: 20px;
 }
-.nav-link{text-decoration: none; color: var(--neutral-600);}
-
-li{
+.nav-link{
+    display: flex;
+    text-decoration: none; 
+    color: var(--neutral-600);
     font-weight: 500;
-} 
-li:hover{
-    background-color: var(--neutral-0);
-    font-weight: bold;
+
+    /*cada elemento ocupa más espacio arriba y abajo*/
+    padding: 10px 14px;
+    border-radius: 8px;
+    gap: 12px;
+    
+}
+.nav-list{
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.nav-link.active{background-color: var(--neutral-0);}
+.nav-link:hover{
+    background-color: var(--neutral-50);
 }
 
 /*Tarjeta clima con sol*/
@@ -158,9 +171,13 @@ li:hover{
     /* border-right: 1px solid var(--neutral-400); */
 }
 .sidebar-legal{
-    padding-top: 20px;
+    
     border-top: 1px solid var(--neutral-400);
     font-family: var(--font-etiquetas);
     font-size: 11px;
     color: var(--neutral-600);
+}
+.sidebar-legal p{
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
